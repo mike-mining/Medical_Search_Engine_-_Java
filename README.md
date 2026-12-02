@@ -12,6 +12,7 @@ A Java search Engine that ranks medical documents against a user query using thr
 
 ---
 
+```
 src/
 ├── Search_Engine/
 │   ├── Display.java            GUI entry point (main). Query box, algorithm
@@ -30,5 +31,6 @@ src/
 │   └── Browse.java             Opens the chosen result in the default browser.
 ├── class diagram.JPG / .ucls   UML class diagram (ArgoUML source + export)
 └── CD.PNG / CD.ucls            Additional design diagram (ArgoUML source + export)
+```
 
 ---
