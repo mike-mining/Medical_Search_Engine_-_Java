@@ -15,11 +15,9 @@ A Java search Engine that ranks medical documents against a user query using thr
 ```
 src/
 ├── Search_Engine/
-│   ├── Display.java            GUI entry point (main). Query box, algorithm
-│   │                           selector, result list, menus.
+│   ├── Display.java            GUI entry point (main). Query box, algorithm selector, result list, menus.
 │   ├── Input.java              Query validation and hand-off to Search.
-│   ├── Search.java             Lucene query execution; dispatches to the
-│   │                           selected ranking algorithm.
+│   ├── Search.java             Lucene query execution; dispatches to the selected ranking algorithm.
 │   ├── tfidf.java              TF-IDF re-ranking.
 │   ├── cosineSimilarity.java   Cosine similarity re-ranking.
 │   ├── KMeans.java             K-Means clustering and cluster-based boost.
