@@ -1,6 +1,7 @@
 # Medical Search Engine - Java
 
 This is elements of a University project that I completed when studying BSc Computer Science in 2012.
+The crawler, Lucene integration, ranking implementations and GUI were written as a single application; the ranking comparison was the assessed core of the work.
 
 A Java search Engine that ranks medical documents against a user query using three Machine Learning algorithms.
 
